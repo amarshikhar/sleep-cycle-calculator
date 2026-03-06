@@ -32,7 +32,7 @@ export default function Home() {
     const time = getCurrentTime();
     setCurrentTime(time);
     const now = new Date();
-    setSleepTimeInput(formatTime(now).replace(':', '%3A'));
+    setSleepTimeInput(formatTime(now));
   }, []);
 
   // Calculate when active tab changes
