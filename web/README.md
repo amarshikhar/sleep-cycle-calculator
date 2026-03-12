@@ -61,16 +61,16 @@ vercel
 
 1. Push your code to GitHub:
 ```bash
-git add web/
+git add .
 git commit -m "Add sleep calculator web app"
-git push origin claude/sleep-cycle-calculator-ueQi5
+git push origin main
 ```
 
 2. Visit [vercel.com](https://vercel.com/new)
 
 3. Connect your GitHub repository:
    - Click "New Project"
-   - Select `amarshikhar/Antigravity_Skills`
+   - Select your forked repository
    - Vercel will auto-detect Next.js configuration
    - Click "Deploy"
 

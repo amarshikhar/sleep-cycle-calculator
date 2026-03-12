@@ -4,8 +4,9 @@
 
 Your web app is **ready to deploy** on Vercel with **ZERO configuration** needed!
 
-### Step 1: Push Code to GitHub (Already Done ✓)
-Your code is on the branch: `claude/sleep-cycle-calculator-ueQi5`
+### Step 1: Push Code to GitHub
+
+Push this repo to your GitHub account, then proceed to Step 2.
 
 ### Step 2: Deploy to Vercel
 
@@ -14,10 +15,10 @@ Your code is on the branch: `claude/sleep-cycle-calculator-ueQi5`
 1. Go to **[vercel.com](https://vercel.com/)**
 2. Click **"+ New Project"** (top right)
 3. Click **"Import Git Repository"**
-4. Paste: `https://github.com/amarshikhar/Antigravity_Skills`
+4. Select your `sleep-cycle-calculator` repository
 5. Click **"Continue"**
 6. In "Configure project":
-   - **Root Directory**: Set to `sleep-cycle-calculator/web`
+   - **Root Directory**: Set to `web`
    - Everything else is automatic ✓
 7. Click **"Deploy"**
 8. **Done!** 🎉 Your app is live in ~2 minutes
@@ -29,7 +30,7 @@ Your code is on the branch: `claude/sleep-cycle-calculator-ueQi5`
 npm install -g vercel
 
 # Navigate to web directory
-cd /home/user/Antigravity_Skills/sleep-cycle-calculator/web
+cd sleep-cycle-calculator/web
 
 # Deploy
 vercel
@@ -141,7 +142,7 @@ If you want to test the web app locally first:
 
 ```bash
 # Navigate to web directory
-cd /home/user/Antigravity_Skills/sleep-cycle-calculator/web
+cd sleep-cycle-calculator/web
 
 # Install dependencies
 npm install
@@ -198,7 +199,7 @@ npm run build
 - Check JavaScript is enabled
 
 ### Issue: Wrong root directory
-- In Vercel settings: set **Root Directory** to `sleep-cycle-calculator/web`
+- In Vercel settings: set **Root Directory** to `web`
 
 ---
 
