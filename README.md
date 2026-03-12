@@ -2,6 +2,10 @@
 
 A science-based sleep calculator that helps you determine optimal sleep and wake times based on circadian rhythm and sleep cycle research.
 
+## Demo
+
+<video src="https://github.com/amarshikhar/sleep-cycle-calculator/raw/main/assets/demo.mp4" controls width="100%"></video>
+
 ## Sleep Science Basics
 
 ### What is a Sleep Cycle?
