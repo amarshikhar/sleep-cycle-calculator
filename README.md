@@ -4,9 +4,8 @@ A science-based sleep calculator that helps you determine optimal sleep and wake
 
 ## Demo
 
-<video src="https://github.com/amarshikhar/sleep-cycle-calculator/releases/download/v1.0.0/demo.mp4" width="100%" controls autoplay muted>
-  Your browser does not support the video tag.
-</video>
+https://github.com/user-attachments/assets/f8c2886e-75fa-414a-81de-13a4852d7527
+
 
 ## Sleep Science Basics
 
